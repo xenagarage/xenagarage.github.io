@@ -1,5 +1,16 @@
+# Jekyll output and caches
 _site/
 .jekyll-cache/
+.jekyll-metadata
 .sass-cache/
+
+# Bundler: locally installed gems and settings
+.bundle/
+vendor/
+
+# GitHub Pages ignores the lockfile, and the github-pages gem already pins
+# exact versions of Jekyll and its plugins.
 Gemfile.lock
+
+# macOS
 .DS_Store

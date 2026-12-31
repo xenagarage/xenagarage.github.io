@@ -26,9 +26,11 @@ plugins:
   - jekyll-sitemap   # /sitemap.xml
 
 # Jekyll 3 replaces its default exclude list with this one, so the gem
-# install directory (vendor/) has to be listed here.
+# install directory (vendor/) has to be listed here. GitHub Pages turns every
+# Markdown file in the root into a page, so repo documents are listed too.
 exclude:
   - README.md
+  - AGENTS.md
   - LICENSE
   - Gemfile
   - Gemfile.lock
