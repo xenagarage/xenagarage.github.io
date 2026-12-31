@@ -1,0 +1,23 @@
+404.html
+  s_0d3092912e5836::t_0b267e38c55fa9 3,5
+_config.yml
+  s_0d3092912e5836::t_61b9a72f66376d 8-14,22,24-26
+robots.txt
+  s_0d3092912e5836::t_91f4ec98380410 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "707688d3a6b9e27c9fc6987226d4d1a9e3afa932",
+  "prompts": {},
+  "sessions": {
+    "s_0d3092912e5836": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "74a74dcc-766e-4912-9851-51e5a4b0b0c5",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "xenagarage <shnsenanur@gmail.com>"
+    }
+  }
+}
