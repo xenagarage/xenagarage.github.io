@@ -1,0 +1,23 @@
+_layouts/default.html
+  s_0d3092912e5836::t_bf918aea60c967 8,10,15,19,26
+_layouts/post.html
+  s_0d3092912e5836::t_9078e2bc91cd06 20
+assets/css/style.css
+  s_0d3092912e5836::t_5c2bd96b0b7b78 10,12-13,28-29,35,44,47,49,52-63,68,124,126,146-147,172-188
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a84913fe76fa5e59f37dce895a7ed4c822925c12",
+  "prompts": {},
+  "sessions": {
+    "s_0d3092912e5836": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "74a74dcc-766e-4912-9851-51e5a4b0b0c5",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "xenagarage <shnsenanur@gmail.com>"
+    }
+  }
+}
