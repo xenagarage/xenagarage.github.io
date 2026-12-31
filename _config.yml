@@ -5,6 +5,13 @@ url: https://xenagarage.github.io
 baseurl: ""
 github_username: xenagarage
 
+# Read by jekyll-seo-tag (meta author, JSON-LD) and jekyll-feed (feed author).
+author:
+  name: xena garage
+social:
+  links:
+    - https://github.com/xenagarage
+
 permalink: /:year/:title/
 markdown: kramdown
 highlighter: rouge
@@ -12,9 +19,11 @@ kramdown:
   input: GFM
   syntax_highlighter: rouge
 
+# All three are on the GitHub Pages plugin allow-list.
 plugins:
-  - jekyll-feed
-  - jekyll-seo-tag
+  - jekyll-feed      # /feed.xml
+  - jekyll-seo-tag   # title, description, canonical URL, Open Graph, JSON-LD
+  - jekyll-sitemap   # /sitemap.xml
 
 exclude:
   - README.md
