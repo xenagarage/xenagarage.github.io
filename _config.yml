@@ -25,8 +25,11 @@ plugins:
   - jekyll-seo-tag   # title, description, canonical URL, Open Graph, JSON-LD
   - jekyll-sitemap   # /sitemap.xml
 
+# Jekyll 3 replaces its default exclude list with this one, so the gem
+# install directory (vendor/) has to be listed here.
 exclude:
   - README.md
   - LICENSE
   - Gemfile
   - Gemfile.lock
+  - vendor/
