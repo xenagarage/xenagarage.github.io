@@ -13,6 +13,7 @@
   --syn-num: #2f62ad;         /* 5.31:1 on --code-bg */
   --sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  color-scheme: light dark;   /* browser scrollbars and form controls follow the system theme */
 }
 
 @media (prefers-color-scheme: dark) {
@@ -170,11 +171,16 @@ pre {
   .post-list a { flex-direction: column; gap: 2px; }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}
+
 /* print: black on white, page chrome hidden, code and tables shown in full */
 @media print {
   :root {
     --bg: #fff; --surface: #fff; --ink: #000; --muted: #444; --line: #bbb;
     --accent: #000; --accent-ink: #000; --code-bg: #fff; --syn-str: #000; --syn-num: #000;
+    color-scheme: light;
   }
   body { font-size: 11pt; }
   .skip-link, .site-header nav, .post-nav, .site-footer { display: none; }
