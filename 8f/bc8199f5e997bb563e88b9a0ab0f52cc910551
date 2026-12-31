@@ -1,0 +1,23 @@
+.ruby-version
+  s_0d3092912e5836::t_37afe0361b7044 1
+Gemfile
+  s_0d3092912e5836::t_c68d0ba791f472 3-15
+_config.yml
+  s_0d3092912e5836::t_eabc913f43aa8b 28-29,35
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "8fbc8199f5e997bb563e88b9a0ab0f52cc910551",
+  "prompts": {},
+  "sessions": {
+    "s_0d3092912e5836": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "74a74dcc-766e-4912-9851-51e5a4b0b0c5",
+        "model": "claude-fable-5-2"
+      },
+      "human_author": "xenagarage <shnsenanur@gmail.com>"
+    }
+  }
+}
