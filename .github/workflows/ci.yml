@@ -1,0 +1,50 @@
+# Builds the site the way GitHub Pages does and checks the output.
+# This workflow only checks. GitHub Pages still builds and publishes the site
+# from the main branch on its own.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build and check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      JEKYLL_ENV: production
+      PAGES_REPO_NWO: ${{ github.repository }}
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      # Reads the Ruby version from .ruby-version and installs the Gemfile.
+      - name: Set up Ruby and install gems
+        uses: ruby/setup-ruby@34b365e1e32b15356c6b9ac5c747c8bcfc9ffd5b # v1.353.0
+        with:
+          bundler-cache: true
+
+      - name: Build the site
+        run: bundle exec jekyll build --strict_front_matter --trace
+
+      # External links are skipped so that a slow or rate-limited remote site
+      # cannot fail the run. Internal links, images and scripts are checked.
+      - name: Check links and markup
+        run: bundle exec htmlproofer ./_site --disable-external
+
+      # Drafts are not published. This step catches front matter and Liquid
+      # errors in them before they move to _posts/.
+      - name: Build with drafts
+        run: bundle exec jekyll build --drafts --strict_front_matter --trace --destination "$RUNNER_TEMP/site-with-drafts"

@@ -1,0 +1,22 @@
+# Weekly update pull requests for the pinned actions and the Gemfile.
+# cooldown waits until a release is 7 days old before proposing it.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        patterns: ["*"]
+
+  # A github-pages bump is safe to merge once
+  # https://pages.github.com/versions.json lists the same version.
+  - package-ecosystem: bundler
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
